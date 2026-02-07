@@ -1,0 +1,24 @@
+{
+  "name": "administrador-presupuesto-backend",
+  "version": "1.0.0",
+  "description": "Backend del proyecto Administrador de Presupuestos de Carrison",
+  "license": "ISC",
+  "author": "carrison",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node --watch index.js",
+    "start": "node index.js",
+    "lint": "standard --fix"
+  },
+  "dependencies": {
+    "cors": "2.8.5",
+    "dotenv": "17.2.4",
+    "express": "5.2.1",
+    "mysql2": "3.16.1",
+    "sequelize": "6.37.7"
+  },
+  "devDependencies": {
+    "standard": "17.1.2"
+  }
+}
